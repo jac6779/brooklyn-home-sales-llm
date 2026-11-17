@@ -267,10 +267,6 @@ Live resources:
 
 ## LLM & AI Implementation
 
-### OCR Processing
-
-Implemented OCR-based preprocessing to extract text from uploaded property documents and images, allowing the system to support richer real-world inputs beyond manually entered fields.
-
 ### Retrieval-Augmented Context
 
 Built a retrieval layer that provides project-specific context to the LLM during inference.
@@ -311,13 +307,12 @@ Validation includes:
 
 The workflow combines:
 
-1. OCR text extraction
-2. retrieval-augmented contextual grounding
-3. LLM-based feature extraction
-4. structured validation
-5. regression model inference
+1. retrieval-augmented contextual grounding
+2. LLM-based feature extraction
+3. structured validation
+4. regression model inference
 
-This allows users to interact with the system using natural language and uploaded content rather than manually providing structured fields.
+This allows users to interact with the system using natural language rather than manually providing structured fields.
 
 
 ### OpenAI API
@@ -360,8 +355,6 @@ brooklyn-home-price-api/
 - FastAPI
 - Uvicorn
 - OpenAI API
-- OCR processing
-- Retrieval-Augmented Generation (RAG)
 - Docker
 - AWS App Runner
 - AWS Secrets Manager
@@ -382,7 +375,7 @@ The exported pipeline was tested on raw property inputs such as:
 Those raw inputs were passed through:
 1. a custom feature builder
 2. the saved preprocessing pipeline
-3. the trained Elastic Net model
+3. the trained OLS model
 
 ### Natural-language input
 The LLM-enabled endpoint accepts prompts such as:
@@ -401,7 +394,6 @@ This project demonstrates:
 - structured preprocessing with reusable sklearn pipelines
 - model comparison using business-readable error metrics
 - LLM integration for natural-language inference
-- OCR-based document ingestion
 - retrieval-augmented contextual grounding
 - hybrid AI architecture combining LLMs with traditional ML models
 - transition from notebook analysis to deployable API infrastructure
