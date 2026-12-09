@@ -242,7 +242,7 @@ The strongest interpretable signals in the selected summary were:
 | Random Forest | 0.830 | 0.701 | $361,345.14 |
 
 **Final model chosen:** OLS / Linear Regression 
-Elastic Net slightly outperformed the alternatives on test MAE while maintaining similar explanatory power, so it was selected as the production model.
+OLS was selected as the final model. While both OLS and Elastic Net achieved identical test adjusted R² scores, OLS had a slightly lower MAE ($345,856.74 versus $345,895.83), making it the preferred model.
 
 ---
 
